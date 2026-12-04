@@ -107,7 +107,7 @@
 					"type": "text",
 					"name": "Texto 1 (cópia)",
 					"text": "Sem conta? Crie uma",
-					"x": -39,
+					"x": -40,
 					"y": -1188,
 					"w": 286,
 					"h": 32,
@@ -138,7 +138,18 @@
 					},
 					"textShadows": [],
 					"filters": {},
-					"stroke": "#FDFCFC"
+					"stroke": "#E8D3AA",
+					"fills": [
+						{
+							"id": "legacy-fill-8i3x98f",
+							"type": "solid",
+							"color": "#e8d3aa",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					],
+					"radius": 30
 				},
 				{
 					"id": "8toe604",
@@ -1368,8 +1379,45 @@
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia) (cópia)",
 					"text": "Servo Pedro",
-					"x": 2261,
-					"y": -2120,
+					"x": 2366,
+					"y": -2122,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "71ti7xn",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia)",
+					"text": "Servo Pedro",
+					"x": 2931,
+					"y": -2100,
 					"w": 294,
 					"h": 37,
 					"fontSize": 24,
@@ -2263,7 +2311,7 @@
 					"fontSize": 24,
 					"fontWeight": 400,
 					"fontFamily": "Aclonica",
-					"color": "#111111",
+					"color": "#FFFFFF",
 					"align": "left",
 					"lineHeight": 1.25,
 					"letterSpacing": 0,
@@ -3110,6 +3158,43 @@
 					},
 					"textShadows": [],
 					"filters": {}
+				},
+				{
+					"id": "g79ej28",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia)",
+					"text": "Senhor Guilherme",
+					"x": 5596,
+					"y": -657,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -3336,6 +3421,43 @@
 					},
 					"textShadows": [],
 					"filters": {}
+				},
+				{
+					"id": "o7rkdtw",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia)",
+					"text": "Servo Pedro",
+					"x": 4030,
+					"y": -2109,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -3373,7 +3495,7 @@
 					"id": "twde6p9",
 					"type": "text",
 					"name": "Texto 1",
-					"text": "Área total:  900M",
+					"text": "Área total:  900 pés",
 					"x": 7920,
 					"y": 355,
 					"w": 420,
@@ -3447,7 +3569,7 @@
 					"id": "3ladqbm",
 					"type": "text",
 					"name": "Texto 1 (cópia)",
-					"text": "Cevada:  200m",
+					"text": "Cevada:  200 pés",
 					"x": 8667,
 					"y": 361,
 					"w": 420,
@@ -3632,7 +3754,7 @@
 					"id": "41al292",
 					"type": "text",
 					"name": "Texto 1 (cópia)",
-					"text": "Largura média:  30m",
+					"text": "Largura média:  30 pés",
 					"x": 7928,
 					"y": 409,
 					"w": 420,
@@ -3669,7 +3791,7 @@
 					"id": "j65xniv",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia)",
-					"text": "Trigo:  400m",
+					"text": "Trigo:  400 pés",
 					"x": 8668,
 					"y": 416,
 					"w": 420,
@@ -3706,7 +3828,7 @@
 					"id": "5k646q3",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia)",
-					"text": "Comprimento total:  30m ",
+					"text": "Comprimento total:  30 pés",
 					"x": 7935,
 					"y": 463,
 					"w": 474,
@@ -3743,7 +3865,7 @@
 					"id": "p447sde",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia) (cópia)",
-					"text": "Pasto:  200m ",
+					"text": "Pasto:  200 pés",
 					"x": 8669,
 					"y": 470,
 					"w": 474,
@@ -3780,7 +3902,7 @@
 					"id": "iu4uul5",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia)",
-					"text": "Ultima atualização:  15/10/1373",
+					"text": "Ultima atualização:  XV/X/MI",
 					"x": 7936,
 					"y": 509,
 					"w": 548,
@@ -4029,6 +4151,43 @@
 						"w": 1007,
 						"h": 671
 					}
+				},
+				{
+					"id": "7g6kuno",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Senhor Guilherme",
+					"x": 8951,
+					"y": -643,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -4066,7 +4225,7 @@
 					"id": "rich2av",
 					"type": "text",
 					"name": "Texto 1",
-					"text": "Área total:  900M",
+					"text": "Área total:  900 pés",
 					"x": 4484,
 					"y": -1420,
 					"w": 420,
@@ -4140,7 +4299,7 @@
 					"id": "2cltemw",
 					"type": "text",
 					"name": "Texto 1 (cópia)",
-					"text": "Cevada:  200m",
+					"text": "Cevada:  200 pés",
 					"x": 5231,
 					"y": -1414,
 					"w": 420,
@@ -4251,7 +4410,7 @@
 					"id": "ooszo7c",
 					"type": "text",
 					"name": "Texto 1 (cópia)",
-					"text": "Largura média:  30m",
+					"text": "Largura média:  30 pés",
 					"x": 4492,
 					"y": -1366,
 					"w": 420,
@@ -4288,7 +4447,7 @@
 					"id": "tzsepdf",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia)",
-					"text": "Trigo:  400m",
+					"text": "Trigo:  400 pés",
 					"x": 5232,
 					"y": -1359,
 					"w": 420,
@@ -4325,7 +4484,7 @@
 					"id": "qhhjb9t",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia)",
-					"text": "Comprimento total:  30m ",
+					"text": "Comprimento total:  30 pés",
 					"x": 4499,
 					"y": -1312,
 					"w": 474,
@@ -4362,7 +4521,7 @@
 					"id": "rjy08pr",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia) (cópia)",
-					"text": "Pasto:  200m ",
+					"text": "Pasto:  200 pés",
 					"x": 5233,
 					"y": -1305,
 					"w": 474,
@@ -4399,7 +4558,7 @@
 					"id": "nrg7mlh",
 					"type": "text",
 					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia)",
-					"text": "Ultima atualização:  15/10/1373",
+					"text": "Ultima atualização:  XV/X/MI",
 					"x": 4500,
 					"y": -1266,
 					"w": 548,
@@ -4586,6 +4745,43 @@
 						"w": 1007,
 						"h": 671
 					}
+				},
+				{
+					"id": "hdje9pc",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Servo Pedro",
+					"x": 5631,
+					"y": -2411,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -4812,6 +5008,43 @@
 						"offset": 0
 					},
 					"filters": {}
+				},
+				{
+					"id": "be8dk8b",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Servo Pedro",
+					"x": 7202,
+					"y": -2521,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -5037,6 +5270,43 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
+					"filters": {}
+				},
+				{
+					"id": "wml2e0y",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Senhor Guilherme",
+					"x": 12271,
+					"y": -631,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
 					"filters": {}
 				}
 			],
@@ -5379,6 +5649,43 @@
 						"offset": 0
 					},
 					"filters": {}
+				},
+				{
+					"id": "g5da6rf",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Senhor Guilherme",
+					"x": 7236,
+					"y": -651,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -5685,6 +5992,43 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
+					"filters": {}
+				},
+				{
+					"id": "xi8q5ia",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia) (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"text": "Senhor Guilherme",
+					"x": 10646,
+					"y": -622,
+					"w": 294,
+					"h": 37,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Aclonica",
+					"color": "#FFFFFF",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
 					"filters": {}
 				}
 			],
